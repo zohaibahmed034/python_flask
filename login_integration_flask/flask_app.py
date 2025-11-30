@@ -3,10 +3,10 @@ import mysql.connector
 
 # --- Database Configuration ---
 DB_CONFIG = {
-    "host": "13.62.103.168",
-    "user": "mysql_user",
-    "password": "Admin123!",
-    "database": "login-db"
+    "host": "localhost",
+    "user": "username",
+    "password": "password",
+    "database": "db name"
 }
 
 app = Flask(__name__)
